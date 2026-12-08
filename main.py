@@ -10,6 +10,8 @@ and pre-FOMC de-risking cascades stops to $54.37.
 import os
 import sys
 
+# v2 after measuring v1 against the field: explicit 24h window added,
+# both concrete levels and the FOMC trigger kept, still one tight line.
 LINE = (
     "SOL 24h low $54.37: failed $62.80 bounce, "
     "Dec 6 $56.49 floor cracks, pre-FOMC stops cascade."
